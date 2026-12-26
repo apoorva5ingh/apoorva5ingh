@@ -1,47 +1,115 @@
 <div align="center">
 
-# Hi, I’m Apoorva Deep Singh 👋
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · apoorva5ingh</sub></p>
+<h1>Apoorva Deep Singh</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>where curiosity becomes creation-apoorv</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-**Freelance developer building small, useful tools**
-
-*“Where curiosity becomes creation.”*
-
-[![GitHub followers](https://img.shields.io/github/followers/apoorva5ingh?style=flat-square&logo=github&label=Follow)](https://github.com/apoorva5ingh)
-[![X](https://img.shields.io/badge/X-@apoorva5ingh-000000?style=flat-square&logo=x)](https://x.com/apoorva5ingh)
-
+<p><a href="https://github.com/apoorva5ingh">GitHub</a> &nbsp;·&nbsp; <a href="https://x.com/apoorva5ingh">X</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/93306950?u=fa0a23a1b179d1fb74c4221b6dbc69aa561086d1&amp;v=4" width="180" alt="Apoorva Deep Singh GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
----
+<h2>What teams can evaluate quickly</h2>
 
-## Selected work
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · JavaScript · HTML</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>34 repositories · 77 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>326 contributions · 59 active days</p></td>
+</tr>
+</table>
 
-| Project | What it does | Stack | Stars |
-|---|---|---|---|
-| [**ERP-Captcha-Reader**](https://github.com/apoorva5ingh/ERP-Captcha-Reader) | Chrome extension that uses OCR to read and autofill the CAPTCHA on a college ERP login page | JavaScript | ![Stars](https://img.shields.io/github/stars/apoorva5ingh/ERP-Captcha-Reader?style=flat-square&label=%E2%98%85) |
-| [**mini-wireshark**](https://github.com/apoorva5ingh/mini-wireshark) | Lightweight command-line packet analyzer and network forensics tool | Python | ![Stars](https://img.shields.io/github/stars/apoorva5ingh/mini-wireshark?style=flat-square&label=%E2%98%85) |
-| [**ai-career-engine**](https://github.com/apoorva5ingh/ai-career-engine) | An AI-focused project for career use cases | Python | ![Stars](https://img.shields.io/github/stars/apoorva5ingh/ai-career-engine?style=flat-square&label=%E2%98%85) |
+<p><sub>where curiosity becomes creation-apoorv</sub></p>
 
-## Toolkit
+<h2>Proof at a glance</h2>
 
-**Languages**
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>34</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>77</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>326</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>18</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=apoorva5ingh"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=apoorva5ingh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F93306950%3Fu%3Dfa0a23a1b179d1fb74c4221b6dbc69aa561086d1%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=apoorva5ingh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F93306950%3Fu%3Dfa0a23a1b179d1fb74c4221b6dbc69aa561086d1%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Apoorva Deep Singh GitHub proof metrics" />
+</picture></a>
+</p>
 
-**Web**
+<h2>Selected work</h2>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=apoorva5ingh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F93306950%3Fu%3Dfa0a23a1b179d1fb74c4221b6dbc69aa561086d1%26v%3D4&repos=apoorva5ingh%2FERP-Captcha-Reader%2Capoorva5ingh%2Fapoorva5ingh%2Capoorva5ingh%2Fmini-wireshark%2Capoorva5ingh%2Fdsaqsns&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=apoorva5ingh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F93306950%3Fu%3Dfa0a23a1b179d1fb74c4221b6dbc69aa561086d1%26v%3D4&repos=apoorva5ingh%2FERP-Captcha-Reader%2Capoorva5ingh%2Fapoorva5ingh%2Capoorva5ingh%2Fmini-wireshark%2Capoorva5ingh%2Fdsaqsns&v=recruiter-projects-1&mode=dark" width="100%" alt="Apoorva Deep Singh selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/apoorva5ingh/ERP-Captcha-Reader">ERP-Captcha-Reader</a></h3>
+<p>Chrome extension for reading and filling CAPTCHA text on a college ERP login page</p>
+<p><sub>JavaScript · ⭐ 15 · 🍴 1</sub></p>
+<p><a href="https://github.com/apoorva5ingh/ERP-Captcha-Reader">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-## How I work
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/apoorva5ingh/apoorva5ingh">apoorva5ingh</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 6</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/apoorva5ingh/mini-wireshark">mini-wireshark</a></h3><p>A lightweight, Python-based CLI packet analyzer and network forensic tool</p><p><sub>Python · ⭐ 5</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/apoorva5ingh/dsaqsns">dsaqsns</a></h3><p>A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)</p><p><sub>C++ · ⭐ 4</sub></p></td>
+</tr>
+</table>
 
-- **Useful over flashy:** solve a real problem first.
-- **Small and focused:** ship something that does one job well.
-- **Clear over vague:** let the code back up the claims.
+<h2>Technical toolkit</h2>
 
-## Let’s work together
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=apoorva5ingh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F93306950%3Fu%3Dfa0a23a1b179d1fb74c4221b6dbc69aa561086d1%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=apoorva5ingh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F93306950%3Fu%3Dfa0a23a1b179d1fb74c4221b6dbc69aa561086d1%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Apoorva Deep Singh technology stack" />
+</picture>
+</p>
 
-I’m available for freelance development and consulting. Have an idea or a problem to solve? [Message me on X](https://x.com/apoorva5ingh).
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>28% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>25% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>20% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>18% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>4% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=apoorva5ingh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F93306950%3Fu%3Dfa0a23a1b179d1fb74c4221b6dbc69aa561086d1%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=apoorva5ingh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F93306950%3Fu%3Dfa0a23a1b179d1fb74c4221b6dbc69aa561086d1%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Apoorva Deep Singh contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/apoorva5ingh">GitHub</a><br /><a href="https://x.com/apoorva5ingh">X</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Apoorva Deep Singh · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=apoorva5ingh">GitSkins</a></sub></p>
