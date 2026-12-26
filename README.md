@@ -1,55 +1,47 @@
-## Selected work
-
 <div align="center">
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=apoorva5ingh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F93306950%3Fu%3Dfa0a23a1b179d1fb74c4221b6dbc69aa561086d1%26v%3D4" alt="apoorva5ingh hero visual" />
-</p>
+# Hi, I’m Apoorva Deep Singh 👋
 
-<p><b>Freelance developer or consultant</b></p>
+**Freelance developer building small, useful tools**
+
+*“Where curiosity becomes creation.”*
+
+[![GitHub followers](https://img.shields.io/github/followers/apoorva5ingh?style=flat-square&logo=github&label=Follow)](https://github.com/apoorva5ingh)
+[![X](https://img.shields.io/badge/X-@apoorva5ingh-000000?style=flat-square&logo=x)](https://x.com/apoorva5ingh)
 
 </div>
 
-## The idea behind the work
+---
 
-> where curiosity becomes creation-apoorv
+## Selected work
 
-- 👥 **15** followers · **14** following
+| Project | What it does | Stack | Stars |
+|---|---|---|---|
+| [**ERP-Captcha-Reader**](https://github.com/apoorva5ingh/ERP-Captcha-Reader) | Chrome extension that uses OCR to read and autofill the CAPTCHA on a college ERP login page | JavaScript | ![Stars](https://img.shields.io/github/stars/apoorva5ingh/ERP-Captcha-Reader?style=flat-square&label=%E2%98%85) |
+| [**mini-wireshark**](https://github.com/apoorva5ingh/mini-wireshark) | Lightweight command-line packet analyzer and network forensics tool | Python | ![Stars](https://img.shields.io/github/stars/apoorva5ingh/mini-wireshark?style=flat-square&label=%E2%98%85) |
+| [**ai-career-engine**](https://github.com/apoorva5ingh/ai-career-engine) | An AI-focused project for career use cases | Python | ![Stars](https://img.shields.io/github/stars/apoorva5ingh/ai-career-engine?style=flat-square&label=%E2%98%85) |
 
-*Small, useful work over vague claims.*
+## Toolkit
 
-## Case studies
+**Languages**
 
-<table>
-<tr><td width="32%"><b><a href="https://github.com/apoorva5ingh/ERP-Captcha-Reader">ERP-Captcha-Reader</a></b></td><td>Chrome extension for reading and filling CAPTCHA text on a college ERP login page<br/><sub>JavaScript · 12 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/apoorva5ingh/mini-wireshark">mini-wireshark</a></b></td><td>A lightweight, Python-based CLI packet analyzer and network forensic tool<br/><sub>Python · 3 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/apoorva5ingh/ai-career-engine">ai-career-engine</a></b></td><td>A selected project from this GitHub profile.<br/><sub>Python · 3 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/apoorva5ingh/apoorva5ingh">apoorva5ingh</a></b></td><td>A selected project from this GitHub profile.<br/><sub>open source · 3 stars</sub></td></tr>
-</table>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-## Creative toolkit
+**Web**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
 
-## Make something memorable
+## How I work
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=apoorva5ingh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F93306950%3Fu%3Dfa0a23a1b179d1fb74c4221b6dbc69aa561086d1%26v%3D4" alt="apoorva5ingh social visual" />
-</p>
+- **Useful over flashy:** solve a real problem first.
+- **Small and focused:** ship something that does one job well.
+- **Clear over vague:** let the code back up the claims.
 
-<a href="https://github.com/apoorva5ingh">GitHub</a> · <a href="https://x.com/apoorva5ingh">X</a>
+## Let’s work together
 
-<p align="center"><sub>Apoorva Deep Singh  · Creative portfolio generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
-
-<!-- gitskins:architecture -->
-### How [apoorva5ingh](https://github.com/apoorva5ingh/apoorva5ingh) works
-
-This is a GitHub profile README for Apoorva Deep Singh, not a software product with runtime code.
-
-<a href="https://github.com/apoorva5ingh/apoorva5ingh"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/repo-diagram/image?owner=apoorva5ingh&amp;repo=apoorva5ingh&amp;theme=dark&amp;v=1794228809628">
-  <img alt="Architecture diagram of apoorva5ingh/apoorva5ingh" src="https://www.gitskins.com/api/repo-diagram/image?owner=apoorva5ingh&amp;repo=apoorva5ingh&amp;theme=light&amp;v=1794228809628">
-</picture></a>
-
-<sub>Drawn from the code by <a href="https://www.gitskins.com">GitSkins</a></sub>
-<!-- /gitskins:architecture -->
+I’m available for freelance development and consulting. Have an idea or a problem to solve? [Message me on X](https://x.com/apoorva5ingh).
